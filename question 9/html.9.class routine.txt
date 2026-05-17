@@ -1,0 +1,92 @@
+
+<html>
+<head>
+    <title>Class Routine</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 70%;
+        }
+        th, td {
+            border: 1px solid black;   
+            text-align: center;	
+        }
+        th {
+            background-color: gray;
+		padding:10px;
+}
+td {
+text-align: Center;
+}
+
+	
+    </style>
+</head>
+<body>
+
+<h2>Class Routine </h2>
+	
+<table>
+    <tr>
+        <th> Days/Time  </th>
+        <th>11am - 12 noon</th>
+        <th>12 noon - 1pm</th>
+        <th>1pm-2pm</th>
+	<th>2pm-2:30pm</th>
+	<th>2:30pm-3:30pm</th>
+	<th>3:30pm-4:30pm</th>
+    </tr>
+    <tr>
+        <td>Sunday</td>
+        <td>OOP in Java</td>
+        <td>Web technology</td>
+        <td>Data Structure & Algrothium</td>
+	<td rowspan="6">Break</td>
+	<td>System Analysis & Design</td>
+	<td>Probability & Statistics</td>
+    </tr>
+    <tr>
+        <td>Monday</td>
+        <td>OOP in Java</td>
+	<td>Web technology</td>
+        <td>Data Structure & Algrothium</td>
+        <td>System Analysis & Design</td>
+	<td>Probability & Statistics</td>
+    </tr>
+    <tr>
+        <td>Tuesday</td>
+        <td> OOP in Java</td>
+	<td>Web technology</td>
+	<td>Data Structure & Algrothium</td>
+	<td>System Analysis & Design</td>
+	<td>Probability & Statistics</td>
+    </tr>
+    <tr>
+        <td>Wednesday</td>
+        <td> OOP in Java</td>
+	<td>Web technology</td>
+	<td>Data Structure & Algrothium</td>
+	<td>System Analysis & Design</td>
+	<td>Probability & Statistics</td>
+    </tr>
+    <tr>
+        <td>Thursday</td>
+        <td>OOP in Java</td>
+	<td>Web technology</td>
+	<td>Data Structure & Algrothium</td>
+	<td></td>
+	<td>Probability & Statistics</td>
+    </tr>
+    <tr>
+        <td>Friday</td>
+        <td>OOP in Java</td>
+	<td>Web technology</td>
+	<td>Data Structure & Algrothium</td>
+	<td></td>
+	<td></td>
+    </tr>
+
+</table>
+</body>
+</html>
+

@@ -1,0 +1,100 @@
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Types of CSS</title>
+
+    <!-- INTERNAL CSS -->
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+        }
+
+        .internal {
+            color: blue;
+            font-size: 20px;
+        }
+    </style>
+
+    <!-- EXTERNAL CSS LINK -->
+    <link rel="stylesheet" href="style12.css">
+</head>
+
+<body>
+
+    <h1>Demonstration of Types of CSS</h1>
+
+    <!-- INLINE CSS -->
+    <p style="color:red; font-weight:bold;">
+        This paragraph uses Inline CSS
+    </p>
+
+    <!-- INTERNAL CSS -->
+    <p class="internal">
+        This paragraph uses Internal CSS
+    </p>
+
+    <!-- EXTERNAL CSS -->
+    <p class="external">
+        This paragraph uses External CSS
+    </p>
+
+</body>
+</html> 
+style12.css
+.external{
+    color:green;
+   font-size: 20px;
+}
+
+<html>
+<head>
+    <title>TU Faculties</title>
+    <style>
+        body {
+            font-family: Arial;
+        }
+        ul {
+            
+	background : red;
+            padding: 20px;
+            width: 300px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Faculties of Tribhuvan University</h2>
+
+<ul>
+    <li>Management
+        <ul>
+            <li>BBA</li>
+            <li>BBS</li>
+            <li>MBA</li>
+        </ul>
+    </li>
+
+    <li>Science
+        <ul>
+            <li>BSc</li>
+            <li>BCA</li>
+            <li>MSc</li>
+        </ul>
+    </li>
+
+    <li>Humanities
+        <ul>
+            <li>BA</li>
+            <li>MA</li>
+            <li>BED</li>
+            <li>MED</li>
+        </ul>
+    </li>
+</ul>
+
+</body>
+</html

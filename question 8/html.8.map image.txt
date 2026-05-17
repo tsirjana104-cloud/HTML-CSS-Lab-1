@@ -1,0 +1,42 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Map Example</title>
+</head>
+<body>
+
+<h2>Image Map with Rectangle, Circle, and Polygon</h2>
+
+<!-- Image -->
+<img src="https://via.placeholder.com/600x400"
+     alt="Sample Image"
+     usemap="#imagemap">
+
+<!-- Image Map -->
+<map name="imagemap">
+
+    <!-- Rectangle Area -->
+    <area shape="rect"
+          coords="50,50,200,150"
+          href="https://www.google.com"
+          alt="Rectangle Area">
+
+    <!-- Circle Area -->
+    <area shape="circle"
+          coords="300,120,60"
+          href="https://www.youtube.com"
+          alt="Circle Area">
+
+    <!-- Polygon Area -->
+    <area shape="poly"
+          coords="400,250,500,200,550,300,450,350"
+          href="https://www.wikipedia.org"
+          alt="Polygon Area">
+
+</map>
+
+</body>
+</html>
+

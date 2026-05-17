@@ -1,0 +1,48 @@
+html>
+<head>
+    <title>TU Faculties</title>
+    <style>
+        body {
+            font-family: Arial;
+        }
+        ul {
+            
+	background : red;
+            padding: 20px;
+            width: 300px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>Faculties of Tribhuvan University</h2>
+
+<ul>
+    <li>Management
+        <ul>
+            <li>BBA</li>
+            <li>BBS</li>
+            <li>MBA</li>
+        </ul>
+    </li>
+
+    <li>Science
+        <ul>
+            <li>BSc</li>
+            <li>BCA</li>
+            <li>MSc</li>
+        </ul>
+    </li>
+
+    <li>Humanities
+        <ul>
+            <li>BA</li>
+            <li>MA</li>
+            <li>BED</li>
+            <li>MED</li>
+        </ul>
+    </li>
+</ul>
+
+</body>
+</html
